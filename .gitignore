@@ -1,0 +1,50 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Generated source archive (not part of the public site)
+public/toolbox-source.zip
+
+# Test output
+coverage/
+playwright-report/
+test-results/
+
+# Local environment files (keep committed examples)
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Deployment metadata
+.vercel/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Temporary and cache files
+*.tmp
+*.temp
+.cache/
+.tmp/
